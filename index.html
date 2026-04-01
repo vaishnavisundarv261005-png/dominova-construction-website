@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prabha Agencies and Real Estate | Build With Confidence</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- Loading Overlay -->
+    <div id="loader" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: var(--white); z-index: 9999; display: flex; justify-content: center; align-items: center; transition: opacity 0.5s ease;">
+        <div class="loader-spinner" style="width: 50px; height: 50px; border: 5px solid var(--light-gray); border-top: 5px solid var(--primary-blue); border-radius: 50%; animation: spin 1s linear infinite;"></div>
+    </div>
+
+    <!-- Header -->
+    <nav>
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <a href="index.html" class="logo">Prabha <span>Agencies</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin/admin.html" class="btn btn-admin" style="padding: 8px 15px;">Admin</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background: linear-gradient(rgba(14, 165, 233, 0.4), rgba(14, 165, 233, 0.6)), url('https://images.unsplash.com/photo-1541915314035-da51daafc2ce?auto=format&fit=crop&w=1600&q=80');">
+        <div class="container hero-content reveal-left">
+            <h1 class="reveal-left">Build With Confidence. <br><span style="color: var(--white); text-shadow: 2px 2px 10px rgba(0,0,0,0.2);">Create with Quality.</span></h1>
+            <p class="reveal-left" style="transition-delay: 0.2s;">Supplying top-grade construction materials & building solutions in and around Guduvanchery.</p>
+            <div class="hero-btns reveal-left" style="transition-delay: 0.4s;">
+                <a href="services.html" class="btn btn-primary">Browse Products</a>
+                <a href="contact.html" class="btn btn-outline" style="border-color: white; color: white;">Request Free Quote</a>
+                <a href="projects.html" class="btn btn-outline" style="border-color: white; color: white;">View Our Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview">
+        <div class="container grid-2">
+            <div class="about-text reveal-left">
+                <p class="subtitle" style="color: var(--primary-blue); font-weight: 800;">WHO WE ARE</p>
+                <h2 class="reveal-left" style="transition-delay: 0.1s;">Your Partner in <br>Construction Excellence.</h2>
+                <p>Founded in Guduvanchery, Prabha Agencies is your neighbourhood partner. We believe strong buildings begin with strong foundations — in material quality, in planning, and in client relationships.</p>
+                <ul class="highlights-list">
+                    <li><i class="fas fa-check-circle"></i> High‑quality materials (Cement, Steel, Sand, etc.)</li>
+                    <li><i class="fas fa-check-circle"></i> Full construction & renovation services</li>
+                    <li><i class="fas fa-check-circle"></i> Expert interior design & finishing</li>
+                </ul>
+                <a href="about.html" class="btn btn-primary mt-20">Learn More About Us</a>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1541888946425-d81bb19480c5?auto=format&fit=crop&w=800&q=80" alt="Construction site" style="border-radius: 10px; box-shadow: var(--box-shadow);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Section (Counters) -->
+    <section class="highlights-counters">
+        <div class="container">
+            <div class="counter-grid">
+                <div class="counter-item">
+                    <h2 class="counter" data-target="150">0</h2>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="counter-item">
+                    <h2 class="counter" data-target="500">0</h2>
+                    <p>Materials Supplied (Tons)</p>
+                </div>
+                <div class="counter-item">
+                    <h2 class="counter" data-target="10">0</h2>
+                    <p>Years Experience</p>
+                </div>
+                <div class="counter-item">
+                    <h2 class="counter" data-target="200">0</h2>
+                    <p>Happy Clients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="services-preview" style="background: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Expert Services</h2>
+                <p>Comprehensive solutions for every step of your project</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass-card reveal">
+                    <i class="fas fa-truck-loading"></i>
+                    <h3>Materials Supply</h3>
+                    <p>High-quality sand, bricks, cement, and steel delivered to your site.</p>
+                </div>
+                <div class="service-card glass-card reveal">
+                    <i class="fas fa-hammer"></i>
+                    <h3>Construction</h3>
+                    <p>End-to-end building services with professional project management.</p>
+                </div>
+                <div class="service-card glass-card reveal">
+                    <i class="fas fa-couch"></i>
+                    <h3>Interior Design</h3>
+                    <p>Modern and functional interiors tailored to your lifestyle.</p>
+                </div>
+            </div>
+            <div class="text-center mt-20">
+                <a href="services.html" class="btn btn-outline">View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section (Dynamic) -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Projects</h2>
+                <p>A glimpse of our commitment to excellence</p>
+            </div>
+            <div class="project-grid" data-limit="3">
+                <!-- Projects will be rendered here by main.js -->
+            </div>
+            <div class="text-center mt-20">
+                <a href="projects.html" class="btn btn-primary">Explore All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Slider -->
+    <section class="testimonials" style="background: var(--primary-blue); color: var(--white);">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: var(--white);">What Our Clients Say</h2>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-item">
+                    <p>"Excellent quality materials and very professional construction support. They delivered exactly what they promised."</p>
+                    <h4>Rajesh Kumar, <span>Guduvanchery</span></h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Prabha Agencies</h3>
+                    <p>Your trusted partner in construction and real estate in Guduvanchery since [Year].</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Guduvanchery, Chennai</p>
+                    <p><i class="fas fa-phone"></i> 988437859</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Prabha Agencies and Real Estate. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
